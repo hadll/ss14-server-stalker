@@ -136,6 +136,9 @@ function get_cookie(key){
 
 function load_cookies(){
     favouriteServers = get_cookie("favourites")
+    if (favouriteServers == null) {
+        favouriteServers = {}
+    }
 }
 
 function toggle_favourite(server){
