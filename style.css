@@ -1,0 +1,13 @@
+table {
+    width: 100%;
+    border: 4px;
+    border-color: black;
+    border-style: solid;
+    text-align: left;
+}
+
+th {
+    border-right-width: 3px;
+    border-right-color: aquamarine;
+    border-right-style: solid;
+}
